@@ -1,0 +1,12 @@
+REGALO DIGITAL — CRISTIAN & LEISI
+
+Contenido:
+- index.html: página romántica.
+- fotos/: las 8 fotografías con retoque suave.
+
+Para probar:
+Abre index.html en un navegador. Las fotos deben permanecer dentro de la carpeta fotos.
+
+Para compartir mediante QR:
+La página debe publicarse primero en un servicio de alojamiento web (por ejemplo, GitHub Pages).
+Después se crea un QR con la dirección pública resultante.
